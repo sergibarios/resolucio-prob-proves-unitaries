@@ -9,9 +9,9 @@ public class Receipt {
     private BigDecimal total;
     private boolean closed;
 
-    private class Line {
-        private BigDecimal pricePerUnit;
-        private int numUnits;
+    private static class Line {
+        private final BigDecimal pricePerUnit;
+        private final int numUnits;
 
         public Line(BigDecimal pricePerUnit, int numUnits) {
             this.pricePerUnit = pricePerUnit;
@@ -59,6 +59,4 @@ public class Receipt {
     public BigDecimal getTotal(){
         return total;
     }
-
-
 }
