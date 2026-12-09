@@ -17,11 +17,8 @@ public class Merger {
         while (i < list1.size() && j < list2.size()) {
             int val1 = list1.get(i);
             int val2 = list2.get(j);
-
             if (val1 < val2) { result.add(val1); i++; }
-
             else if (val2 < val1) { result.add(val2); j++; }
-
             else { // Both are equal: add once to avoid duplicates in the result
                 result.add(val1); i++; j++;
             }
